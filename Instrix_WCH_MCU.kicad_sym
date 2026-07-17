@@ -4312,6 +4312,28 @@
 				)
 			)
 		)
+		(property "MANUFACTURER_PART_NUMBER" "CH32V317VCT6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2943979"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "CH32V317VCT6_1_1"
 			(rectangle
 				(start 12.7 24.13)
