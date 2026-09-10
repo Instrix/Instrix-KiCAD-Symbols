@@ -196,7 +196,7 @@
 				)
 			)
 		)
-		(property "Value" "OPA2189IDBV"
+		(property "Value" "OPA2189IDGK"
 			(at 9.144 -4.318 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -239,7 +239,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" ""
+		(property "MANUFACTURER_PART_NUMBER" "OPA2189IDGKT"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -250,7 +250,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2862877"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
