@@ -117,7 +117,7 @@
 					(type background)
 				)
 			)
-			(pin unspecified line
+			(pin power_out line
 				(at 15.24 12.7 180)
 				(length 2.54)
 				(name "OUT"
@@ -135,7 +135,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 0 0)
 				(length 2.54)
 				(name "IN2"
@@ -153,7 +153,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -7.62 0)
 				(length 2.54)
 				(name "CP2"
@@ -171,7 +171,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 -5.08 0)
 				(length 2.54)
 				(name "OV2"
@@ -189,7 +189,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 5.08 0)
 				(length 2.54)
 				(name "OV1"
@@ -207,7 +207,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at -15.24 7.62 0)
 				(length 2.54)
 				(name "PR1"
@@ -225,7 +225,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at -15.24 12.7 0)
 				(length 2.54)
 				(name "IN1"
@@ -243,7 +243,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 -5.08 180)
 				(length 2.54)
 				(name "ST"
@@ -261,7 +261,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 0 180)
 				(length 2.54)
 				(name "ILM"
@@ -279,7 +279,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 15.24 5.08 180)
 				(length 2.54)
 				(name "SS"
@@ -297,7 +297,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at -15.24 -12.7 0)
 				(length 2.54)
 				(name "GND"
@@ -317,7 +317,7 @@
 			)
 		)
 		(symbol "TPS2121RUXR_1_1"
-			(pin unspecified line
+			(pin power_out line
 				(at 15.24 12.7 180)
 				(length 2.54)
 				(hide yes)
